@@ -1,0 +1,83 @@
+/* ===== Estilos generales ===== */
+body {
+  background-color: #272b33;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.titulo {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+/* ===== Navbar ===== */
+.logo-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffd54f, #f57c00);
+  display: inline-block;
+}
+
+.btn-dbz {
+  background-color: #ffc107;
+  color: #000;
+  font-weight: 700;
+  padding: 8px 12px;
+}
+
+/* ===== Tarjetas ===== */
+.card-personaje {
+  background-color: #3c3e44;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-personaje:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.card-personaje .img-contenedor {
+  background-color: #ffffff;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-personaje img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card-personaje:hover img {
+  transform: scale(1.08);
+}
+
+.card-personaje .card-body {
+  color: #ffffff;
+}
+
+.card-personaje .nombre {
+  font-weight: 800;
+  font-size: 1.2rem;
+  margin-bottom: 2px;
+}
+
+.dato-amarillo {
+  color: #ffc107;
+  font-weight: 700;
+}
+
+.etiqueta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
